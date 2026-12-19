@@ -1,5 +1,7 @@
 # Кредитный калькулятор
 
+[![Tests](https://github.com/vladsu-dev/credit-calculator/actions/workflows/tests.yml/badge.svg)](https://github.com/vladsu-dev/credit-calculator/actions/workflows/tests.yml)
+
 Учебный проект курса **«Основы Python с практическими проектами»** на Hyperskill.
 Пройдены все **4/4 этапа**, итоговая проверка — «Вы завершили проект!».
 
@@ -76,4 +78,8 @@ Overpayment = 14628
 python3 -m unittest discover -s tests -v
 ```
 
-Тесты проверяют расчёт аннуитета и дифференцированных платежей, переплату, склонения и обработку некорректных параметров.
+Тесты проверяют расчёт аннуитета и дифференцированных платежей, переплату, форматирование срока в годы и месяцы и обработку некорректных параметров.
+
+## Лицензия
+
+[MIT](LICENSE) © 2026 Vladislav Subarev.
